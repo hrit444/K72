@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: lfont;
+  src: url(../fonts/Lausanne-300.woff2);
+}
+
+@font-face {
+  font-family: bfont;
+  src: url(../fonts/Lausanne-500.woff2);
+}
+
+.prevent-select {
+  -webkit-user-select: none; /* Safari */
+  -ms-user-select: none; /* IE 10 and IE 11 */
+  user-select: none; /* Standard syntax */
+}
